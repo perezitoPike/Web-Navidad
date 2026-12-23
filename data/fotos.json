@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "fotos": [
+    { "id": "foto-01", "src": "assets/fotos/foto-01.jpg", "etiqueta": "Primera Navidad", "dedicatoria": "Nuestra primera Navidad juntos" },
+    { "id": "foto-02", "src": "assets/fotos/foto-02.jpg", "etiqueta": "Risas en la cocina", "dedicatoria": "Tu risa es mi sonido favorito" },
+    { "id": "foto-03", "src": "assets/fotos/foto-03.jpg", "etiqueta": "Paseo de otoño", "dedicatoria": "Gracias por cada paseo" },
+    { "id": "foto-04", "src": "assets/fotos/foto-04.jpg", "etiqueta": "Primer viaje", "dedicatoria": "Siempre te elegiría otra vez" },
+    { "id": "foto-05", "src": "assets/fotos/foto-05.jpg", "etiqueta": "Café de los domingos", "dedicatoria": "Contigo hasta el último café" },
+    { "id": "foto-06", "src": "assets/fotos/foto-06.jpg", "etiqueta": "Día de playa", "dedicatoria": "Qué lindo día fue este" },
+    { "id": "foto-07", "src": "assets/fotos/foto-07.jpg", "etiqueta": "Atardecer", "dedicatoria": "Mi lugar favorito es a tu lado" },
+    { "id": "foto-08", "src": "assets/fotos/foto-08.jpg", "etiqueta": "Noche de estrellas", "dedicatoria": "Hasta las estrellas se alinearon" },
+    { "id": "foto-09", "src": "assets/fotos/foto-09.jpg", "etiqueta": "Baile", "dedicatoria": "Bailaríamos bajo la lluvia" },
+    { "id": "foto-10", "src": "assets/fotos/foto-10.jpg", "etiqueta": "Sonrisa", "dedicatoria": "Tu sonrisa ilumina mi día" },
+    { "id": "foto-11", "src": "assets/fotos/foto-11.jpg", "etiqueta": "Excursión", "dedicatoria": "Una aventura más, juntos" },
+    { "id": "foto-12", "src": "assets/fotos/foto-12.jpg", "etiqueta": "Cumpleaños", "dedicatoria": "Feliz cumpleaños, mi amor" },
+    { "id": "foto-13", "src": "assets/fotos/foto-13.jpg", "etiqueta": "Fiesta con amigos", "dedicatoria": "Sin ti no sería lo mismo" },
+    { "id": "foto-14", "src": "assets/fotos/foto-14.jpg", "etiqueta": "Cena casera", "dedicatoria": "Cocinamos juntos y quedó rico" },
+    { "id": "foto-15", "src": "assets/fotos/foto-15.jpg", "etiqueta": "Ruta en carretera", "dedicatoria": "Cada kilómetro valió la pena" },
+    { "id": "foto-16", "src": "assets/fotos/foto-16.jpg", "etiqueta": "Parque", "dedicatoria": "Me encanta verte reír así" },
+    { "id": "foto-17", "src": "assets/fotos/foto-17.jpg", "etiqueta": "Mudanza", "dedicatoria": "Eres mi hogar" },
+    { "id": "foto-18", "src": "assets/fotos/foto-18.jpg", "etiqueta": "Nuestra cafetería", "dedicatoria": "Nuestro rincón favorito" },
+    { "id": "foto-19", "src": "assets/fotos/foto-19.jpg", "etiqueta": "Mercado", "dedicatoria": "Te quiero más cada día" },
+    { "id": "foto-20", "src": "assets/fotos/foto-20.jpg", "etiqueta": "Montaña", "dedicatoria": "Mi compañero de aventuras" },
+    { "id": "foto-21", "src": "assets/fotos/foto-21.jpg", "etiqueta": "Abrazo", "dedicatoria": "Un abrazo que lo dice todo" },
+    { "id": "foto-22", "src": "assets/fotos/foto-22.jpg", "etiqueta": "Estudiando juntos", "dedicatoria": "Gracias por tu paciencia" },
+    { "id": "foto-23", "src": "assets/fotos/foto-23.jpg", "etiqueta": "Primera nevada", "dedicatoria": "Nieve, mantas y tu compañía" },
+    { "id": "foto-24", "src": "assets/fotos/foto-24.jpg", "etiqueta": "Árbol de este año", "dedicatoria": "Feliz Navidad, amor" },
+    { "id": "foto-25", "src": "assets/fotos/foto-25.jpg", "etiqueta": "Cierre de año", "dedicatoria": "Este año fue el mejor" }
+  ]
+}

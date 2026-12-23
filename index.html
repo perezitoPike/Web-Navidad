@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1826">
+  <meta name="description" content="Un regalo navideño con nuestros recuerdos.">
+  <title>Feliz Navidad, para ti</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+  <div id="nieve" class="nieve" aria-hidden="true"></div>
+
+  <!-- ===== Pantalla intro: sobre rojo con sello ===== -->
+  <section id="intro" class="intro" aria-labelledby="intro-titulo">
+    <h1 id="intro-titulo" class="visually-hidden">Carta navideña</h1>
+    <button id="btn-sobre" class="sobre" type="button" aria-label="Abrir la carta">
+      <span class="sobre__cuerpo">
+        <span class="sobre__solapa"></span>
+        <span class="sobre__sello" aria-hidden="true">⛄</span>
+      </span>
+      <span class="sobre__pista">Toca el sello para abrir</span>
+    </button>
+  </section>
+
+  <!-- ===== Escena principal ===== -->
+  <main id="escena" class="escena" hidden>
+
+    <header class="barra">
+      <h2 class="barra__titulo">Feliz Navidad</h2>
+      <button id="btn-luces" class="btn-luces" type="button" aria-pressed="true">
+        <span class="enchufe" aria-hidden="true"></span>
+        Luces del árbol
+      </button>
+    </header>
+
+    <!-- Solo visible en celular: cambia entre árbol y percheros -->
+    <nav class="pestanas" aria-label="Cambiar de vista">
+      <button class="pestana is-activa" type="button" data-vista="arbol" aria-current="true">Árbol</button>
+      <button class="pestana" type="button" data-vista="percheros">Percheros</button>
+    </nav>
+
+    <div id="vista" class="vista">
+
+      <section class="panel panel--arbol" data-vista="arbol" aria-label="Árbol de Navidad">
+        <div id="arbol" class="arbol">
+          <svg class="arbol__svg" viewBox="0 0 200 260" aria-hidden="true" focusable="false">
+            <rect class="arbol__tronco" x="92" y="222" width="16" height="30" rx="2"/>
+            <polygon class="arbol__capa" points="100,22 128,80 72,80"/>
+            <polygon class="arbol__capa" points="100,50 142,130 58,130"/>
+            <polygon class="arbol__capa" points="100,96 158,192 42,192"/>
+            <polygon class="arbol__capa" points="100,150 172,232 28,232"/>
+            <polygon class="arbol__estrella" points="100,2 103,10 111,10 105,15 107,23 100,18 93,23 95,15 89,10 97,10"/>
+            <path class="arbol__guirnalda" d="M62 118 Q100 148 138 118 M50 160 Q100 194 150 160"/>
+
+            <g class="arbol__luces">
+              <circle class="luz"           style="--i:0"  cx="100" cy="42"  r="3"/>
+              <circle class="luz luz--rojo" style="--i:1"  cx="84"  cy="70"  r="3"/>
+              <circle class="luz luz--azul" style="--i:2"  cx="116" cy="74"  r="3"/>
+              <circle class="luz"           style="--i:3"  cx="74"  cy="110" r="3"/>
+              <circle class="luz luz--rojo" style="--i:4"  cx="100" cy="112" r="3"/>
+              <circle class="luz"           style="--i:5"  cx="126" cy="116" r="3"/>
+              <circle class="luz luz--azul" style="--i:6"  cx="64"  cy="160" r="3"/>
+              <circle class="luz"           style="--i:7"  cx="88"  cy="160" r="3"/>
+              <circle class="luz luz--rojo" style="--i:8"  cx="118" cy="168" r="3"/>
+              <circle class="luz"           style="--i:9"  cx="134" cy="166" r="3"/>
+              <circle class="luz luz--azul" style="--i:10" cx="56"  cy="206" r="3"/>
+              <circle class="luz"           style="--i:11" cx="78"  cy="200" r="3"/>
+              <circle class="luz luz--rojo" style="--i:12" cx="100" cy="200" r="3"/>
+              <circle class="luz"           style="--i:13" cx="124" cy="210" r="3"/>
+              <circle class="luz luz--azul" style="--i:14" cx="146" cy="206" r="3"/>
+            </g>
+
+            <g class="arbol__adornos">
+              <circle class="adorno adorno--rojo"  cx="92"  cy="98"  r="4"/>
+              <circle class="adorno adorno--oro"   cx="84"  cy="138" r="4"/>
+              <circle class="adorno adorno--azul"  cx="108" cy="132" r="4"/>
+              <circle class="adorno adorno--rojo"  cx="146" cy="186" r="4"/>
+              <circle class="adorno adorno--oro"   cx="60"  cy="186" r="4"/>
+              <circle class="adorno adorno--azul"  cx="100" cy="172" r="4"/>
+            </g>
+          </svg>
+          <!-- Aquí se colocarán las fotos en Fase 2 (posiciones en %) -->
+          <div id="zona-arbol" class="zona-colocacion"></div>
+        </div>
+      </section>
+
+      <section class="panel panel--percheros" data-vista="percheros" aria-label="Percheros laterales">
+        <div id="perchero-izq" class="perchero perchero--izq" aria-label="Perchero izquierdo">
+          <div class="perchero__cuerda"></div>
+          <div class="perchero__cuerda"></div>
+        </div>
+        <div id="perchero-der" class="perchero perchero--der" aria-label="Perchero derecho">
+          <div class="perchero__cuerda"></div>
+          <div class="perchero__cuerda"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Caja de recuerdos: siempre visible abajo, al alcance del pulgar -->
+    <section class="caja" aria-labelledby="caja-titulo">
+      <div class="caja__cabecera">
+        <h3 id="caja-titulo" class="caja__titulo">Caja de recuerdos</h3>
+        <span id="contador" class="caja__contador">0</span>
+      </div>
+      <ul id="lista-fotos" class="caja__lista"></ul>
+      <p id="estado-carga" class="caja__estado"></p>
+    </section>
+
+  </main>
+
+  <!-- ===== Modal: vista ampliada estilo Polaroid ===== -->
+  <div id="modal" class="modal" hidden>
+    <div id="modal-polaroid" class="polaroid" role="dialog" aria-modal="true" aria-labelledby="modal-dedicatoria">
+      <img id="modal-img" class="polaroid__foto" alt="">
+      <p id="modal-dedicatoria" class="polaroid__texto"></p>
+    </div>
+    <p class="modal__pista">Toca fuera para cerrar</p>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
