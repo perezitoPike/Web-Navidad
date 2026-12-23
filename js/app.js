@@ -1,3 +1,6 @@
+import { iniciarColocacion } from "./colocacion.js";
+import { iniciarNavegacionCaja } from "./caja-navegacion.js";
+
 /* ==========================================================
    Regalo navideño · Fase 1 · Lógica base
    ========================================================== */
@@ -248,6 +251,8 @@ async function iniciar() {
     }
 
     renderizarCaja(fotos);
+    iniciarColocacion({ fotos, abrirModal });
+    iniciarNavegacionCaja();
     ocultarEstado();
   } catch (error) {
     console.error("No se pudieron cargar los recuerdos:", error);

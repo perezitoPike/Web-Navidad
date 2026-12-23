@@ -682,3 +682,168 @@ body:not(.luces-apagadas) .arbol {
     display: none;
   }
 }
+
+
+/* ==========================================================
+   Fase 2 · Colocación de recuerdos
+   ========================================================== */
+
+/* Sin esto, en celular el navegador toma el gesto como scroll */
+.caja__item,
+.foto-colocada {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.caja__item img,
+.foto-colocada img {
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+.is-origen {
+  opacity: 0.35;
+}
+
+.zona-destino {
+  outline: 2px dashed var(--oro);
+  outline-offset: 6px;
+  border-radius: 12px;
+}
+
+body.arrastrando {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Foto colocada en el árbol o en un perchero */
+.foto-colocada {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  z-index: 2;
+  width: 60px;
+  height: 60px;
+  padding: 3px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--crema);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
+  transform: translate(-50%, -50%) rotate(var(--giro, 0deg));
+  cursor: grab;
+  pointer-events: auto;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.foto-colocada img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+/* Pinza rosa de la referencia "Nuestro 2026" */
+.foto-colocada--perchero::before {
+  content: "";
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  width: 22px;
+  height: 12px;
+  transform: translateX(-50%);
+  border-radius: 2px;
+  background: #e7508a;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Foto que se está arrastrando */
+.foto-fantasma {
+  position: fixed;
+  z-index: 20;
+  width: 72px;
+  height: 72px;
+  padding: 4px;
+  border-radius: 6px;
+  background: var(--crema);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.5);
+  transform: translate(-50%, -50%) rotate(-4deg) scale(1.08);
+  pointer-events: none;
+}
+
+.foto-fantasma img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+@media (min-width: 768px) {
+  .foto-colocada {
+    width: 76px;
+    height: 76px;
+  }
+
+  .foto-fantasma {
+    width: 88px;
+    height: 88px;
+  }
+}
+
+/* ==========================================================
+   Fase 3 · Navegación de la caja por tandas
+   ========================================================== */
+
+.caja__carrusel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.caja__carrusel .caja__lista {
+  flex: 1;
+  min-width: 0;
+}
+
+.caja__flecha {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid rgba(255, 244, 223, 0.35);
+  border-radius: 50%;
+  background: rgba(7, 14, 24, 0.35);
+  color: var(--crema);
+  cursor: pointer;
+  transition: opacity 0.2s ease, background 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.caja__flecha svg {
+  width: 22px;
+  height: 22px;
+}
+
+.caja__flecha:not(:disabled):active {
+  background: rgba(240, 195, 106, 0.25);
+}
+
+.caja__flecha:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* Si todas las fotos caben, las flechas se ocultan sin mover el diseño */
+.caja__carrusel--fijo .caja__flecha {
+  visibility: hidden;
+}
+
+/* La lista ya no necesita deslizarse con el dedo: las flechas la controlan */
+.caja__lista {
+  overscroll-behavior-x: contain;
+}
