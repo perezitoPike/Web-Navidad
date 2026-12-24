@@ -6,8 +6,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0d1826">
   <meta name="description" content="Un regalo navideño con nuestros recuerdos.">
-  <title>Feliz Navidad, para ti</title>
-
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Feliz Navidad, para ti">
+  <meta property="og:description" content="Un regalo navideño con nuestros recuerdos.">
+  <meta property="og:url" content="https://perezitopike.github.io/Web-Navidad/">
+  <meta property="og:image" content="https://perezitopike.github.io/Web-Navidad/assets/img/portada.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Feliz Navidad, Esdena</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -21,8 +29,17 @@
 
   <div id="nieve" class="nieve" aria-hidden="true"></div>
 
+  <!-- ===== Portada: nombre del destinatario ===== -->
+  <section id="portada" class="portada" aria-labelledby="portada-nombre">
+    <span class="portada__adorno" aria-hidden="true">🎄</span>
+    <p class="portada__para">Para</p>
+    <h1 id="portada-nombre" class="portada__nombre">ti</h1>
+    <p class="portada__texto">Preparé algo especial con nuestros recuerdos.</p>
+    <button id="btn-portada" class="portada__boton" type="button">Toca para abrir</button>
+  </section>
+
   <!-- ===== Pantalla intro: sobre rojo con sello ===== -->
-  <section id="intro" class="intro" aria-labelledby="intro-titulo">
+  <section id="intro" class="intro" aria-labelledby="intro-titulo" hidden>
     <h1 id="intro-titulo" class="visually-hidden">Carta navideña</h1>
     <button id="btn-sobre" class="sobre" type="button" aria-label="Abrir la carta">
       <span class="sobre__cuerpo">
@@ -37,11 +54,17 @@
   <main id="escena" class="escena" hidden>
 
     <header class="barra">
-      <h2 class="barra__titulo">Feliz Navidad</h2>
-      <button id="btn-luces" class="btn-luces" type="button" aria-pressed="true">
-        <span class="enchufe" aria-hidden="true"></span>
-        Luces del árbol
-      </button>
+      <h2 class="barra__titulo">Feliz Navidad Amorcito 2026</h2>
+      <div class="barra__controles">
+        <button id="btn-musica" class="btn-luces btn-musica" type="button" aria-pressed="true" aria-label="Silenciar la música">
+          <span class="musica__nota" aria-hidden="true">♪</span>
+          <span class="btn__texto">Música</span>
+        </button>
+        <button id="btn-luces" class="btn-luces" type="button" aria-pressed="true" aria-label="Encender o apagar las luces del árbol">
+          <span class="enchufe" aria-hidden="true"></span>
+          <span class="btn__texto">Luces del árbol</span>
+        </button>
+      </div>
     </header>
 
     <!-- Solo visible en celular: cambia entre árbol y percheros -->

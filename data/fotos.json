@@ -1,30 +1,257 @@
 {
   "version": 1,
   "fotos": [
-    { "id": "foto-01", "src": "assets/fotos/foto-01.jpg", "etiqueta": "Primera Navidad", "dedicatoria": "Nuestra primera Navidad juntos" },
-    { "id": "foto-02", "src": "assets/fotos/foto-02.jpg", "etiqueta": "Risas en la cocina", "dedicatoria": "Tu risa es mi sonido favorito" },
-    { "id": "foto-03", "src": "assets/fotos/foto-03.jpg", "etiqueta": "Paseo de otoño", "dedicatoria": "Gracias por cada paseo" },
-    { "id": "foto-04", "src": "assets/fotos/foto-04.jpg", "etiqueta": "Primer viaje", "dedicatoria": "Siempre te elegiría otra vez" },
-    { "id": "foto-05", "src": "assets/fotos/foto-05.jpg", "etiqueta": "Café de los domingos", "dedicatoria": "Contigo hasta el último café" },
-    { "id": "foto-06", "src": "assets/fotos/foto-06.jpg", "etiqueta": "Día de playa", "dedicatoria": "Qué lindo día fue este" },
-    { "id": "foto-07", "src": "assets/fotos/foto-07.jpg", "etiqueta": "Atardecer", "dedicatoria": "Mi lugar favorito es a tu lado" },
-    { "id": "foto-08", "src": "assets/fotos/foto-08.jpg", "etiqueta": "Noche de estrellas", "dedicatoria": "Hasta las estrellas se alinearon" },
-    { "id": "foto-09", "src": "assets/fotos/foto-09.jpg", "etiqueta": "Baile", "dedicatoria": "Bailaríamos bajo la lluvia" },
-    { "id": "foto-10", "src": "assets/fotos/foto-10.jpg", "etiqueta": "Sonrisa", "dedicatoria": "Tu sonrisa ilumina mi día" },
-    { "id": "foto-11", "src": "assets/fotos/foto-11.jpg", "etiqueta": "Excursión", "dedicatoria": "Una aventura más, juntos" },
-    { "id": "foto-12", "src": "assets/fotos/foto-12.jpg", "etiqueta": "Cumpleaños", "dedicatoria": "Feliz cumpleaños, mi amor" },
-    { "id": "foto-13", "src": "assets/fotos/foto-13.jpg", "etiqueta": "Fiesta con amigos", "dedicatoria": "Sin ti no sería lo mismo" },
-    { "id": "foto-14", "src": "assets/fotos/foto-14.jpg", "etiqueta": "Cena casera", "dedicatoria": "Cocinamos juntos y quedó rico" },
-    { "id": "foto-15", "src": "assets/fotos/foto-15.jpg", "etiqueta": "Ruta en carretera", "dedicatoria": "Cada kilómetro valió la pena" },
-    { "id": "foto-16", "src": "assets/fotos/foto-16.jpg", "etiqueta": "Parque", "dedicatoria": "Me encanta verte reír así" },
-    { "id": "foto-17", "src": "assets/fotos/foto-17.jpg", "etiqueta": "Mudanza", "dedicatoria": "Eres mi hogar" },
-    { "id": "foto-18", "src": "assets/fotos/foto-18.jpg", "etiqueta": "Nuestra cafetería", "dedicatoria": "Nuestro rincón favorito" },
-    { "id": "foto-19", "src": "assets/fotos/foto-19.jpg", "etiqueta": "Mercado", "dedicatoria": "Te quiero más cada día" },
-    { "id": "foto-20", "src": "assets/fotos/foto-20.jpg", "etiqueta": "Montaña", "dedicatoria": "Mi compañero de aventuras" },
-    { "id": "foto-21", "src": "assets/fotos/foto-21.jpg", "etiqueta": "Abrazo", "dedicatoria": "Un abrazo que lo dice todo" },
-    { "id": "foto-22", "src": "assets/fotos/foto-22.jpg", "etiqueta": "Estudiando juntos", "dedicatoria": "Gracias por tu paciencia" },
-    { "id": "foto-23", "src": "assets/fotos/foto-23.jpg", "etiqueta": "Primera nevada", "dedicatoria": "Nieve, mantas y tu compañía" },
-    { "id": "foto-24", "src": "assets/fotos/foto-24.jpg", "etiqueta": "Árbol de este año", "dedicatoria": "Feliz Navidad, amor" },
-    { "id": "foto-25", "src": "assets/fotos/foto-25.jpg", "etiqueta": "Cierre de año", "dedicatoria": "Este año fue el mejor" }
+    {
+      "id": "foto (1)",
+      "src": "assets/fotos/foto (1).jpg",
+      "etiqueta": "Equipo en la cancha",
+      "dedicatoria": "Somos el mejor equipo"
+    },
+    {
+      "id": "foto (2)",
+      "src": "assets/fotos/foto (2).jpg",
+      "etiqueta": "Noche de luces",
+      "dedicatoria": "Hasta las luces nos sonríen"
+    },
+    {
+      "id": "foto (3)",
+      "src": "assets/fotos/foto (3).jpeg",
+      "etiqueta": "Selfie en el gimnasio",
+      "dedicatoria": "Tu sonrisa me da energía"
+    },
+    {
+      "id": "foto (4)",
+      "src": "assets/fotos/foto (4).jpg",
+      "etiqueta": "Baile de colores",
+      "dedicatoria": "Contigo, cada momento es una fiesta"
+    },
+    {
+      "id": "foto (5)",
+      "src": "assets/fotos/foto (5).jpg",
+      "etiqueta": "Gorritos de Navidad",
+      "dedicatoria": "Contigo, la Navidad es más linda"
+    },
+    {
+      "id": "foto (6)",
+      "src": "assets/fotos/foto (6).jpg",
+      "etiqueta": "Noche de árbol",
+      "dedicatoria": "Hasta las luces se ven mejor a tu lado"
+    },
+    {
+      "id": "foto (7)",
+      "src": "assets/fotos/foto (7).jpg",
+      "etiqueta": "Paseo por el túnel de luces",
+      "dedicatoria": "Gracias por cada paseo"
+    },
+    {
+      "id": "foto (8)",
+      "src": "assets/fotos/foto (8).jpg",
+      "etiqueta": "Corazones en las manos",
+      "dedicatoria": "Mi corazón siempre está contigo"
+    },
+    {
+      "id": "foto (9)",
+      "src": "assets/fotos/foto (9).jpg",
+      "etiqueta": "Paseo por la plaza",
+      "dedicatoria": "Contigo, cada lugar es una aventura"
+    },
+    {
+      "id": "foto (10)",
+      "src": "assets/fotos/foto (10).jpg",
+      "etiqueta": "Entrenando juntos",
+      "dedicatoria": "Contigo, hasta el último round"
+    },
+    {
+      "id": "foto (11)",
+      "src": "assets/fotos/foto (11).jpg",
+      "etiqueta": "Noche elegante",
+      "dedicatoria": "Te elegiría en cada fiesta"
+    },
+    {
+      "id": "foto (12)",
+      "src": "assets/fotos/foto (12).jpg",
+      "etiqueta": "Paseo desde arriba",
+      "dedicatoria": "Hasta desde lejos se nota lo bien que estamos"
+    },
+    {
+      "id": "foto (13)",
+      "src": "assets/fotos/foto (13).jpg",
+      "etiqueta": "Noche de Halloween",
+      "dedicatoria": "Contigo me divierto hasta en Halloween"
+    },
+    {
+      "id": "foto (14)",
+      "src": "assets/fotos/foto (14).jpg",
+      "etiqueta": "Metas cumplidas",
+      "dedicatoria": "Juntos cumplimos cada meta"
+    },
+    {
+      "id": "foto (15)",
+      "src": "assets/fotos/foto (15).jpg",
+      "etiqueta": "Tu foto favorita",
+      "dedicatoria": "Contigo, amorcito, eres mi favorita"
+    },
+    {
+      "id": "foto (16)",
+      "src": "assets/fotos/foto (16).jpg",
+      "etiqueta": "Día de San Valentín",
+      "dedicatoria": "Cada día es San Valentín contigo"
+    },
+    {
+      "id": "foto (17)",
+      "src": "assets/fotos/foto (17).jpg",
+      "etiqueta": "Beso en el auto",
+      "dedicatoria": "Un beso que dice todo"
+    },
+    {
+      "id": "foto (18)",
+      "src": "assets/fotos/foto (18).jpg",
+      "etiqueta": "Baile con globos",
+      "dedicatoria": "Bailaríamos toda la noche"
+    },
+    {
+      "id": "foto (19)",
+      "src": "assets/fotos/foto (19).jpg",
+      "etiqueta": "Almuerzo juntos",
+      "dedicatoria": "Me encanta compartir la mesa contigo"
+    },
+    {
+      "id": "foto (20)",
+      "src": "assets/fotos/foto (20).jpg",
+      "etiqueta": "Beso en la calle",
+      "dedicatoria": "Te quiero más cada día"
+    },
+    {
+      "id": "foto (21)",
+      "src": "assets/fotos/foto (21).jpg",
+      "etiqueta": "Cariño de cerca",
+      "dedicatoria": "Hasta el silencio se siente bonito contigo"
+    },
+    {
+      "id": "foto (22)",
+      "src": "assets/fotos/foto (22).jpg",
+      "etiqueta": "Beso bajo el neón",
+      "dedicatoria": "Tu cariño es mi lugar favorito"
+    },
+    {
+      "id": "foto (23)",
+      "src": "assets/fotos/foto (23).jpg",
+      "etiqueta": "Pulseras a juego",
+      "dedicatoria": "Dos muñecas, un mismo corazón"
+    },
+    {
+      "id": "foto (24)",
+      "src": "assets/fotos/foto (24).jpg",
+      "etiqueta": "Viaje en bus",
+      "dedicatoria": "Cada viaje es mejor contigo"
+    },
+    {
+      "id": "foto (25)",
+      "src": "assets/fotos/foto (25).jpg",
+      "etiqueta": "Halloween en el salón",
+      "dedicatoria": "Contigo hasta en Halloween"
+    },
+    {
+      "id": "foto (26)",
+      "src": "assets/fotos/foto (26).jpg",
+      "etiqueta": "Selfie en el gimnasio",
+      "dedicatoria": "Tu sonrisa me da energía"
+    },
+    {
+      "id": "foto (27)",
+      "src": "assets/fotos/foto (27).jpg",
+      "etiqueta": "Equipo de a dos",
+      "dedicatoria": "Somos el mejor equipo"
+    },
+    {
+      "id": "foto (28)",
+      "src": "assets/fotos/foto (28).jpg",
+      "etiqueta": "Corazón de dedos",
+      "dedicatoria": "Contigo, mi corazón está completo"
+    },
+    {
+      "id": "foto (29)",
+      "src": "assets/fotos/foto (29).jpg",
+      "etiqueta": "Pulseras de colores",
+      "dedicatoria": "Hilos que nos unen"
+    },
+    {
+      "id": "foto (30)",
+      "src": "assets/fotos/foto (30).jpg",
+      "etiqueta": "Pasos juntos",
+      "dedicatoria": "Cada paso contigo"
+    },
+    {
+      "id": "foto (31)",
+      "src": "assets/fotos/foto (31).jpg",
+      "etiqueta": "Noche elegante",
+      "dedicatoria": "Te elegiría en cada fiesta"
+    },
+    {
+      "id": "foto (32)",
+      "src": "assets/fotos/foto (32).jpeg",
+      "etiqueta": "Gorritos de Navidad",
+      "dedicatoria": "Contigo, la Navidad es más linda"
+    },
+    {
+      "id": "foto (33)",
+      "src": "assets/fotos/foto (33).jpeg",
+      "etiqueta": "Aventura en la calle de sombrillas",
+      "dedicatoria": "Tu compañía hace cada calle especial"
+    },
+    {
+      "id": "foto (34)",
+      "src": "assets/fotos/foto (34).jpeg",
+      "etiqueta": "Selfie de tarde",
+      "dedicatoria": "Mi lugar favorito es a tu lado"
+    },
+    {
+      "id": "foto (35)",
+      "src": "assets/fotos/foto (35).jpeg",
+      "etiqueta": "Sonrisas juntos",
+      "dedicatoria": "Tu sonrisa ilumina mi día"
+    },
+    {
+      "id": "foto (36)",
+      "src": "assets/fotos/foto (36).jpeg",
+      "etiqueta": "Beso en el pasillo",
+      "dedicatoria": "Eres mi lugar favorito"
+    },
+    {
+      "id": "foto (37)",
+      "src": "assets/fotos/foto (37).jpeg",
+      "etiqueta": "Risas juntos",
+      "dedicatoria": "Tu risa es mi sonido favorito"
+    },
+    {
+      "id": "foto (38)",
+      "src": "assets/fotos/foto (38).jpeg",
+      "etiqueta": "Paseo bajo las sombrillas",
+      "dedicatoria": "Cada paso contigo es una aventura"
+    },
+    {
+      "id": "foto (39)",
+      "src": "assets/fotos/foto (39).jpeg",
+      "etiqueta": "Abrazo de luces azules",
+      "dedicatoria": "Contigo, el tiempo se detiene"
+    },
+    {
+      "id": "foto (40)",
+      "src": "assets/fotos/foto (40).jpeg",
+      "etiqueta": "Ruta juntos",
+      "dedicatoria": "Cada kilómetro valió la pena"
+    },
+    {
+      "id": "foto (41)",
+      "src": "assets/fotos/foto (41).jpeg",
+      "etiqueta": "Frío y cariño",
+      "dedicatoria": "Hasta el silencio se siente bonito contigo"
+    },
+    {
+      "id": "foto (42)",
+      "src": "assets/fotos/foto (42).jpeg",
+      "etiqueta": "Frío y abrazos",
+      "dedicatoria": "Un abrazo que lo dice todo"
+    }
   ]
 }

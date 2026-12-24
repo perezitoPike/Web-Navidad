@@ -1,5 +1,7 @@
 import { iniciarColocacion } from "./colocacion.js";
 import { iniciarNavegacionCaja } from "./caja-navegacion.js";
+import { iniciarPortada } from "./portada.js";
+import { iniciarMusica } from "./musica.js";
 
 /* ==========================================================
    Regalo navideño · Fase 1 · Lógica base
@@ -10,7 +12,7 @@ const CONFIG = Object.freeze({
   duracionAperturaMs: 1000,
   cantidadCopos: 40,
   cantidadMinFotos: 20,
-  cantidadMaxFotos: 30,
+  cantidadMaxFotos: 60,
 });
 
 const elementos = {
@@ -234,6 +236,8 @@ function configurarModal() {
 /* ---------- Inicio ---------- */
 async function iniciar() {
   generarNieve(elementos.nieve, CONFIG.cantidadCopos);
+  iniciarPortada();
+  iniciarMusica();
 
   elementos.btnSobre.addEventListener("click", abrirSobre, { once: true });
   configurarLuces();

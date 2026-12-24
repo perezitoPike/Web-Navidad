@@ -847,3 +847,174 @@ body.arrastrando {
 .caja__lista {
   overscroll-behavior-x: contain;
 }
+
+/* ==========================================================
+   Fase 3 · Portada, música y generador de enlace
+   ========================================================== */
+
+/* ---------- Portada ---------- */
+.portada {
+  position: fixed;
+  inset: 0;
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 24px;
+  text-align: center;
+  animation: entrar 0.9s ease-out both;
+}
+
+.portada__adorno {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.portada__para {
+  margin: 8px 0 0;
+  font-family: var(--fuente-manuscrita);
+  font-size: 1.9rem;
+  opacity: 0.9;
+}
+
+.portada__nombre {
+  max-width: 92vw;
+  margin: 0;
+  font-family: var(--fuente-titulo);
+  font-size: clamp(2.6rem, 13vw, 4.4rem);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--oro);
+  text-shadow: 0 0 18px rgba(240, 195, 106, 0.35);
+  overflow-wrap: anywhere;
+}
+
+.portada__texto {
+  max-width: 320px;
+  margin: 6px 0 0;
+  color: var(--crema);
+  opacity: 0.85;
+}
+
+.portada__boton {
+  min-height: 52px;
+  margin-top: 26px;
+  padding: 0 28px;
+  border: 1px solid var(--oro);
+  border-radius: 999px;
+  background: rgba(240, 195, 106, 0.12);
+  color: var(--crema);
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- Barra: controles de música y luces ---------- */
+.barra__controles {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-musica {
+  justify-content: center;
+}
+
+.musica__nota {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.btn-musica.is-silenciada .musica__nota {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+/* En celular, solo iconos para que la barra quepa */
+@media (max-width: 767px) {
+  .barra__titulo {
+    font-size: 1.25rem;
+  }
+
+  .btn-luces,
+  .btn-musica {
+    width: 48px;
+    padding: 0;
+  }
+
+  .btn__texto {
+    display: none;
+  }
+}
+
+/* ---------- Generador de enlace (enlace.html) ---------- */
+.pagina-enlace {
+  overflow: auto;
+}
+
+.enlace {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 40px 20px 48px;
+  color: var(--crema);
+}
+
+.enlace__titulo {
+  margin: 0 0 8px;
+  font-family: var(--fuente-titulo);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.enlace__ayuda,
+.enlace__vista {
+  color: rgba(255, 244, 223, 0.85);
+}
+
+.enlace .form-label {
+  margin-top: 16px;
+  color: var(--crema);
+  font-weight: 600;
+}
+
+.enlace .form-control {
+  min-height: 52px;
+}
+
+.enlace__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.enlace__boton {
+  min-height: 52px;
+  padding: 0 22px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--oro);
+  color: var(--noche);
+  font-weight: 700;
+}
+
+.enlace__boton--secundario {
+  border-color: rgba(255, 244, 223, 0.45);
+  background: transparent;
+  color: var(--crema);
+}
+
+.enlace__aviso {
+  min-height: 1.5em;
+  margin: 12px 0 0;
+  color: var(--oro);
+}
+
+.enlace__volver {
+  display: inline-block;
+  margin-top: 24px;
+  color: var(--oro);
+}

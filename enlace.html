@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d1826">
+  <meta name="robots" content="noindex">
+  <title>Crear enlace del regalo</title>
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="pagina-enlace">
+
+  <main class="enlace">
+    <h1 class="enlace__titulo">Crear enlace del regalo</h1>
+    <p class="enlace__ayuda">Escribe el nombre de quien recibirá el regalo y copia el enlace.</p>
+
+    <form id="form-enlace" autocomplete="off">
+      <label for="nombre" class="form-label">Nombre de quien recibe</label>
+      <input id="nombre" class="form-control" type="text" maxlength="30" placeholder="Ej. Ana" enterkeyhint="done">
+    </form>
+
+    <p class="enlace__vista">La portada dirá: Para <strong id="vista-previa">ti</strong></p>
+
+    <label for="enlace-salida" class="form-label">Enlace</label>
+    <input id="enlace-salida" class="form-control" type="text" readonly>
+
+    <div class="enlace__acciones">
+      <button id="btn-copiar" class="enlace__boton" type="button">Copiar enlace</button>
+      <button id="btn-compartir" class="enlace__boton enlace__boton--secundario" type="button" hidden>Compartir</button>
+    </div>
+
+    <p id="aviso-enlace" class="enlace__aviso" role="status"></p>
+
+    <a id="ver-regalo" class="enlace__volver" href="index.html">Ver el regalo como lo verá la persona</a>
+  </main>
+
+  <script type="module" src="js/enlace.js"></script>
+</body>
+</html>
